@@ -1,3 +1,5 @@
+**뉴진스(New Jeans)-Hype Boy**
+
 (1, 2, 3, 4)
 
 Baby, got me looking so crazy
