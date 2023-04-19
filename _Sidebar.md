@@ -1,4 +1,5 @@
-뉴진스(New Jeans)-OMG
+뉴진스 (New Jeans)-OMG
+
 이 노래는 it's about you baby
 Only you
 You you you
