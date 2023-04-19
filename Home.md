@@ -1,6 +1,6 @@
 Welcome to the Study wiki!
 ----
-# 뉴진스
+# 뉴진스(New Jeans)
 ## 디토(Ditto)
 ### 가사
 Hoo-ooh-ooh-ooh
@@ -61,4 +61,4 @@ Hoo-ooh-ooh-ooh
 # 문서링크
 [Ruk47](https://github.com/Ruk47/Study)
 
-[뉴진스(New Jeans) 쿠키](https://github.com/Ruk47/Study/wiki/미생성)
+[뉴진스(New Jeans)-쿠키](https://github.com/Ruk47/Study/wiki/미생성)
